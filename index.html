@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Document Locker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🚗 Digital Document Locker for Drivers</h1>
+
+    <!-- Upload Section -->
+    <h2>Upload Documents</h2>
+
+    <input type="text" id="docName" placeholder="Enter Document Name (DL, RC, Insurance)">
+    <input type="file" id="docFile">
+    <button onclick="uploadDocument()">Upload</button>
+
+    <p id="msg"></p>
+
+    <!-- Display Section -->
+    <h2>Uploaded Documents</h2>
+    <ul id="docList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
